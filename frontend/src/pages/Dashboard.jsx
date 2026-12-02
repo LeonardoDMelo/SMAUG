@@ -114,7 +114,9 @@ const Dashboard = () => {
 
       <main className="mx-auto max-w-6xl px-4 py-8">
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-white">Dashboard</h1>
+            <h1 data-testid="dashboard-title" className="text-3xl font-bold text-white">
+              Dashboard
+            </h1>
           <p className="text-sm text-slate-400">
             Olá, {user?.name}. Visão geral da sua coleção.
           </p>

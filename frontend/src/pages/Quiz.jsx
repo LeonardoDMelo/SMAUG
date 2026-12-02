@@ -112,6 +112,7 @@ const Quiz = () => {
           {isAdmin ? (
             <button
               type="button"
+              data-testid="quiz-reset-button"
               onClick={handleReset}
               disabled={resetting || loading}
               className="inline-flex items-center gap-2 rounded-lg border border-cyan-500/40 bg-slate-900 px-4 py-2 text-sm font-semibold text-cyan-300 transition hover:border-cyan-400 hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"

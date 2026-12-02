@@ -44,7 +44,7 @@ const Navbar = () => {
               Quiz Diário
             </NavLink>
             {isPrimaryAdmin ? (
-              <NavLink to="/users" className={linkClass}>
+              <NavLink to="/users" data-testid="nav-users" className={linkClass}>
                 <Shield className="h-4 w-4" />
                 Usuários
               </NavLink>
@@ -60,6 +60,7 @@ const Navbar = () => {
           </div>
           <button
             type="button"
+            data-testid="logout-button"
             onClick={handleLogout}
             className="rounded-md bg-slate-800 px-3 py-2 text-sm font-medium text-slate-200 transition hover:bg-red-600 hover:text-white"
           >

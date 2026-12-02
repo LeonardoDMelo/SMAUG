@@ -133,6 +133,24 @@ Mapa pasta a pasta: [`docs/SMAUG-Pastas-e-Arquivos.pdf`](docs/SMAUG-Pastas-e-Arq
 Como testar no Swagger: [`docs/SMAUG-Como-Testar-Swagger.pdf`](docs/SMAUG-Como-Testar-Swagger.pdf)  
 Documentação completa para estudo/apresentação: [`DOCUMENTACAO.md`](DOCUMENTACAO.md)
 
+### Regras de negócio (versionadas)
+
+Especificações em Markdown — fonte da verdade para produto e testes:
+
+- [`docs/regras-negocio/`](docs/regras-negocio/) — RN-01 … RN-05  
+- [`ESTRATEGIA-TESTES.md`](ESTRATEGIA-TESTES.md) — como o Playwright valida essas regras
+
+### Testes E2E (Playwright)
+
+Com backend (`:3000`) e frontend (`:5173`) rodando:
+
+```bash
+cd e2e
+npm install
+npx playwright install chromium
+npm test
+```
+
 ---
 
 ## API (resumo)

@@ -112,7 +112,10 @@ const Achievements = () => {
         </div>
 
         {isAdmin ? (
-          <section className="mb-6 rounded-xl border border-amber-500/30 bg-slate-900 p-4">
+          <section
+            data-testid="achievements-admin-panel"
+            className="mb-6 rounded-xl border border-amber-500/30 bg-slate-900 p-4"
+          >
             <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-amber-400">

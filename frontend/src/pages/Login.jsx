@@ -36,6 +36,7 @@ const Login = () => {
 
       <form
         onSubmit={handleSubmit}
+        data-testid="login-form"
         className="relative z-10 w-full max-w-md rounded-2xl border border-slate-800 bg-slate-900/90 p-8 shadow-2xl shadow-emerald-950/40 backdrop-blur"
       >
         <div className="mb-8 text-center">
@@ -51,7 +52,10 @@ const Login = () => {
         </div>
 
         {error && (
-          <div className="mb-5 rounded-lg border border-red-500/40 bg-red-950/60 px-4 py-3 text-sm text-red-300">
+          <div
+            data-testid="login-error"
+            className="mb-5 rounded-lg border border-red-500/40 bg-red-950/60 px-4 py-3 text-sm text-red-300"
+          >
             {error}
           </div>
         )}
@@ -65,6 +69,7 @@ const Login = () => {
             required
             autoComplete="email"
             placeholder="voce@email.com"
+            data-testid="login-email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="w-full rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 text-white placeholder:text-slate-600 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/30"
@@ -80,6 +85,7 @@ const Login = () => {
             required
             autoComplete="current-password"
             placeholder="••••••••"
+            data-testid="login-password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             className="w-full rounded-lg border border-slate-700 bg-slate-950 px-4 py-3 text-white placeholder:text-slate-600 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/30"
@@ -89,6 +95,7 @@ const Login = () => {
         <button
           type="submit"
           disabled={submitting}
+          data-testid="login-submit"
           className="mb-5 w-full rounded-lg bg-emerald-500 px-4 py-3 text-sm font-bold uppercase tracking-wider text-slate-950 transition hover:bg-emerald-400 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {submitting ? 'Entrando...' : 'Entrar'}
